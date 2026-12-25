@@ -65,6 +65,7 @@ export function addDaysKey(key: string, days: number): string {
 }
 
 export function pct(v: number | null | undefined, digits = 1): string {
+  if (v == null || !Number.isFinite(v)) return '—';
   if (v === null || v === undefined) return '—';
   return v == null ? '—' : `${(v * 100).toFixed(digits)}%`;
 }

@@ -19,6 +19,7 @@ export default function Match({
   const _match = (fixtures || []).find((x) => x.id === id) as any;
   const _sport = _match?.sp || (_match?.c?.includes('basketball') ? 'basketball' : _match?.c?.includes('icehockey') ? 'icehockey' : '');
   const isBasketball = _sport === 'basketball';
+  const isFootball = !_sport || _sport === 'football';
 
   const { tz, favourites, toggleFavourite } = usePrefs();
   const [tab, setTab] = useState<(typeof TABS)[number]>('Model');
@@ -152,7 +153,7 @@ export default function Match({
 
       {tab === 'Model' && (
         <div className="split-3">
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+          <div className={isFootball ? 'model-cards' : 'model-cards hide-football'} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
             <div className="card card-pad">
               <div className="card-head" style={{ padding: '0 0 12px', border: 'none' }}>
                 <h2>Match result probabilities</h2>
@@ -171,10 +172,10 @@ export default function Match({
                 </div>
               ))}
               <div style={{ display: 'flex', gap: 16, marginTop: 14, fontSize: 12 }} className="dim">
-                <span>{!isBasketball && 'Double chance'} 1X {pct(m.p.h + m.p.d, 0)}</span>
+                {isFootball && <span>{isFootball && 'Double chance'} 1X {pct(m.p.h + m.p.d, 0)}</span>}
                 <span>X2 {pct(m.p.d + m.p.a, 0)}</span>
                 <span>12 {pct(m.p.h + m.p.a, 0)}</span>
-                <span>DNB home {pct(m.p.h / Math.max(0.001, m.p.h + m.p.a), 0)}</span>
+                {isFootball && <span>DNB home {pct(m.p.h / Math.max(0.001, m.p.h + m.p.a), 0)}</span>}
               </div>
             </div>
 
