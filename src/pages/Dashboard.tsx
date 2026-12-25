@@ -109,7 +109,7 @@ export default function Dashboard({ meta, fixtures, comps, go }: Props) {
                   </div>
                 </div>
                 <div className="fx-prob">
-                  <ProbBar h={f.mdl.p.h} d={f.mdl.p.d} a={f.mdl.p.a} />
+                  <ProbBar h={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h} d={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d} a={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a} />
                 </div>
               </div>
             ))}
@@ -257,7 +257,7 @@ export default function Dashboard({ meta, fixtures, comps, go }: Props) {
                   </div>
                 </div>
                 <div className="right num dim" style={{ fontSize: 11.5 }}>
-                  {pct(Math.max(f.mdl.p.h, f.mdl.p.d, f.mdl.p.a), 0)}
+                  {pct(Math.max((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h, (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d, (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a), 0)}
                 </div>
               </div>
             ))}

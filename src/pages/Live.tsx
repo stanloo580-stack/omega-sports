@@ -67,7 +67,7 @@ export default function Live({ fixtures, go }: { fixtures?: Fixture[] | null; go
                 </div>
               </div>
               <div className="fx-prob">
-                <ProbBar h={f.mdl.p.h} d={f.mdl.p.d} a={f.mdl.p.a} />
+                <ProbBar h={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h} d={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d} a={(f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a} />
               </div>
               <div className="fx-score">
                 <span className="dim" style={{ fontSize: 11 }}>
@@ -111,7 +111,7 @@ export default function Live({ fixtures, go }: { fixtures?: Fixture[] | null; go
                   <td className="right num gold">
                     {f.hg}–{f.ag}
                   </td>
-                  <td className="right dim num">{pct(Math.max(f.mdl.p.h, f.mdl.p.d, f.mdl.p.a), 0)}</td>
+                  <td className="right dim num">{pct(Math.max((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h, (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d, (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a), 0)}</td>
                 </tr>
               ))}
             </tbody>
