@@ -44,7 +44,7 @@ jobs:
       - name: Build football pipeline JSON
         run: python3 -m pipeline.build_data
       - name: Merge multisport data
-        run: python3 -m engine.merge_multisport
+        run: python3 -m engine.merge_multisport && python3 -m engine.v4_engine
       - name: Install JS dependencies
         run: pnpm install --no-frozen-lockfile
       - name: Build production site

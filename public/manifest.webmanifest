@@ -1,13 +1,23 @@
 {
-  "name": "Omega Sports Intelligence",
-  "short_name": "Omega Sports",
+  "name": "\u03a9 Global Football Intelligence 4.0",
+  "short_name": "Omega 4.0",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#060910",
   "theme_color": "#060910",
   "icons": [
-    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }

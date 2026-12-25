@@ -4,6 +4,11 @@ import { useJson } from './lib/data';
 import { TZ_OPTIONS, fmtDate, relTime, tzLabel } from './lib/format';
 import Dashboard from './pages/Dashboard';
 import Fixtures from './pages/Fixtures';
+import ValueFinder from './pages/ValueFinder';
+import PerformanceLab from './pages/PerformanceLab';
+import RiskIntel from './pages/RiskIntel';
+import ResearchAssistant from './pages/ResearchAssistant';
+import GlobalCoverage from './pages/GlobalCoverage';
 import Match from './pages/Match';
 import OddsCentre from './pages/OddsCentre';
 import Live from './pages/Live';
@@ -53,7 +58,12 @@ const NAV = [
   { id: 'soonest', label: 'Soonest', ico: '🔥' },
   { id: 'streaks', label: 'Longest streaks', ico: '🏆' },
   { id: 'value', label: 'Best odds', ico: '💎' },
-  { id: 'predictions', label: 'Prediction record', ico: '🧠' },
+  { id: 'value_finder', label: 'Value Finder', icon: '💎' },
+    { id: 'performance', label: 'Performance Lab', icon: '📊' },
+    { id: 'risk', label: 'Risk Intel', icon: '🛡️' },
+    { id: 'research', label: 'Research AI', icon: '🧠' },
+    { id: 'global', label: 'Global Coverage', icon: '🌍' },
+    { id: 'predictions', label: 'Prediction record', ico: '🧠' },
   { id: 'multisport', label: 'Multi-sport', ico: '🏀' },
   { id: 'engine', label: 'Engine & audit', ico: '⛁' },
   { id: 'coverage', label: 'Coverage', ico: '▦' },
@@ -155,7 +165,7 @@ const title = NAV.find((n) => n.id === page)?.label || (page === 'match' ? 'Matc
             <div className="brand-mark">Ω</div>
             <div className="brand-text">
               <b>Omega Sports</b>
-              <span>Intelligence 3.0</span>
+              <span>Football Intelligence 4.0</span>
             </div>
           </div>
 
@@ -226,11 +236,16 @@ const title = NAV.find((n) => n.id === page)?.label || (page === 'match' ? 'Matc
             {page === 'streaks' && <Streaks comps={comps} go={go} />}
             {page === 'value' && <BestOdds />}
             {page === 'predictions' && <Predictions />}
-            {page === 'multisport' && <MultiSport />}
+            {page === 'value_finder' && <ValueFinder />}
+        {page === 'performance' && <PerformanceLab />}
+        {page === 'risk' && <RiskIntel />}
+        {page === 'research' && <ResearchAssistant />}
+        {page === 'global' && <GlobalCoverage />}
+        {page === 'multisport' && <MultiSport />}
             {page === 'engine' && <Engine />}
             {page === 'coverage' && <Coverage meta={meta} comps={comps} />}
             <div className="footer-note">
-              Ω Sports Intelligence 3.0 · research terminal (football · basketball · ice hockey). Fixtures and results from
+              Ω Global Football Intelligence 4.0 · research terminal (football · basketball · ice hockey). Fixtures and results from
               football-data.co.uk and fixturedownload.com. Prices are genuine bookmaker quotes captured by the
               providers; unavailable markets are labelled, never estimated. Probabilities are model estimates, not
               guarantees. Today: {today}.
