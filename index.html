@@ -27,7 +27,7 @@
     var r = document.getElementById('root');
     if (r && !r.innerHTML.trim()) {
       var d = document.createElement('pre');
-      d.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:99999;background:#222;color:#0f0;padding:12px;font-size:13px;white-space:pre-wrap;';
+      d.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#222;color:#0f0;padding:12px;font-size:13px;white-space:pre-wrap;';
       d.textContent = 'ROOT IS EMPTY AFTER 3s. Scripts: ' + Array.from(document.scripts).map(function(s){return s.src}).join(', ');
       document.documentElement.appendChild(d);
     }
