@@ -6,7 +6,7 @@ export function loadJson<T>(file: string): Promise<T> {
   if (!cache.has(file)) {
     cache.set(
       file,
-      fetch(`/data/${file}`)
+      fetch(`./data/${file}`)
         .then((r) => {
           if (!r.ok) throw new Error(`data ${file} unavailable (${r.status})`);
           return r.json();
