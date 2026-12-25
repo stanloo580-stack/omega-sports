@@ -66,17 +66,17 @@ export function addDaysKey(key: string, days: number): string {
 
 export function pct(v: number | null | undefined, digits = 1): string {
   if (v === null || v === undefined) return '—';
-  return `${(v * 100).toFixed(digits)}%`;
+  return v == null ? '—' : `${(v * 100).toFixed(digits)}%`;
 }
 
 export function odds(v: number | null | undefined): string {
   if (v === null || v === undefined) return '—';
-  return v.toFixed(2);
+  return v == null ? '—' : v.toFixed(2);
 }
 
 export function num(v: number | null | undefined, digits = 1): string {
   if (v === null || v === undefined) return '—';
-  return v.toFixed(digits);
+  return v == null ? '—' : v.toFixed(digits);
 }
 
 export function relTime(iso: string): string {

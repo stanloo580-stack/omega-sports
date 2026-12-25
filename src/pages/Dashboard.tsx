@@ -215,7 +215,7 @@ export default function Dashboard({ meta, fixtures, comps, go }: Props) {
                     </td>
                     <td className="right">
                       <span className={e.won ? 'teal' : 'red'}>{e.won ? 'won' : 'lost'}</span>{' '}
-                      <span className="num gold">{e.odds.toFixed(2)}</span>
+                      <span className="num gold">{e.odds != null ? e.odds.toFixed(2) : '—'}</span>
                     </td>
                   </tr>
                 ))}

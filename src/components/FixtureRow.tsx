@@ -71,7 +71,7 @@ export function FixtureRow({ fx, go }: { fx: Fixture; go: (p: string) => void })
           </b>
         ) : (
           <span className="dim" style={{ fontSize: 11 }}>
-            {fx.mdl.lh.toFixed(1)}–{fx.mdl.la.toFixed(1)} xG
+            {(fx.mdl?.lh ?? 0).toFixed(1)}–{(fx.mdl?.la ?? 0).toFixed(1)} xG
           </span>
         )}
         <div style={{ marginTop: 4 }}>
