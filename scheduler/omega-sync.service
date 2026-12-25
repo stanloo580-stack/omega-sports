@@ -1,0 +1,11 @@
+[Unit]
+Description=Omega Sports Intelligence — provider sync, model run, document rebuild
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/omega
+ExecStart=/usr/bin/python3 -m engine.sync --days-ahead 7 --history-days 45
+# optional credentials (never commit real values)
+EnvironmentFile=-/etc/omega/omega.env
+TimeoutStartSec=1800

@@ -1,0 +1,457 @@
+{
+ "generated_at": "2026-12-24T18:09:54+00:00",
+ "season": "2627",
+ "total": 64,
+ "ok": 64,
+ "failed": [],
+ "files": [
+  {
+   "file": "main_E0.csv",
+   "status": "OK",
+   "bytes": 78241,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_E1.csv",
+   "status": "OK",
+   "bytes": 128584,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_E2.csv",
+   "status": "OK",
+   "bytes": 113901,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_E3.csv",
+   "status": "OK",
+   "bytes": 116834,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_EC.csv",
+   "status": "OK",
+   "bytes": 128390,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/EC.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_SC0.csv",
+   "status": "OK",
+   "bytes": 54531,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+   "fetched_at": "2026-12-24T18:09:44+00:00"
+  },
+  {
+   "file": "main_SC1.csv",
+   "status": "OK",
+   "bytes": 46437,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
+   "fetched_at": "2026-12-24T18:09:45+00:00"
+  },
+  {
+   "file": "main_SC2.csv",
+   "status": "OK",
+   "bytes": 47100,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SC2.csv",
+   "fetched_at": "2026-12-24T18:09:45+00:00"
+  },
+  {
+   "file": "main_SC3.csv",
+   "status": "OK",
+   "bytes": 44311,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SC3.csv",
+   "fetched_at": "2026-12-24T18:09:45+00:00"
+  },
+  {
+   "file": "main_D1.csv",
+   "status": "OK",
+   "bytes": 60344,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+   "fetched_at": "2026-12-24T18:09:45+00:00"
+  },
+  {
+   "file": "main_D2.csv",
+   "status": "OK",
+   "bytes": 69443,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+   "fetched_at": "2026-12-24T18:09:46+00:00"
+  },
+  {
+   "file": "main_I1.csv",
+   "status": "OK",
+   "bytes": 75848,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+   "fetched_at": "2026-12-24T18:09:46+00:00"
+  },
+  {
+   "file": "main_I2.csv",
+   "status": "OK",
+   "bytes": 85794,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_SP1.csv",
+   "status": "OK",
+   "bytes": 81753,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_SP2.csv",
+   "status": "OK",
+   "bytes": 98793,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_F1.csv",
+   "status": "OK",
+   "bytes": 59999,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_F2.csv",
+   "status": "OK",
+   "bytes": 64281,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_N1.csv",
+   "status": "OK",
+   "bytes": 71571,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+   "fetched_at": "2026-12-24T18:09:47+00:00"
+  },
+  {
+   "file": "main_B1.csv",
+   "status": "OK",
+   "bytes": 64781,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+   "fetched_at": "2026-12-24T18:09:48+00:00"
+  },
+  {
+   "file": "main_P1.csv",
+   "status": "OK",
+   "bytes": 63490,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+   "fetched_at": "2026-12-24T18:09:48+00:00"
+  },
+  {
+   "file": "main_T1.csv",
+   "status": "OK",
+   "bytes": 68481,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+   "fetched_at": "2026-12-24T18:09:48+00:00"
+  },
+  {
+   "file": "main_G1.csv",
+   "status": "OK",
+   "bytes": 49793,
+   "url": "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
+   "fetched_at": "2026-12-24T18:09:48+00:00"
+  },
+  {
+   "file": "extra_ARG.csv",
+   "status": "OK",
+   "bytes": 935075,
+   "url": "https://www.football-data.co.uk/new/ARG.csv",
+   "fetched_at": "2026-12-24T18:09:49+00:00"
+  },
+  {
+   "file": "extra_AUT.csv",
+   "status": "OK",
+   "bytes": 356373,
+   "url": "https://www.football-data.co.uk/new/AUT.csv",
+   "fetched_at": "2026-12-24T18:09:49+00:00"
+  },
+  {
+   "file": "extra_BRA.csv",
+   "status": "OK",
+   "bytes": 695327,
+   "url": "https://www.football-data.co.uk/new/BRA.csv",
+   "fetched_at": "2026-12-24T18:09:50+00:00"
+  },
+  {
+   "file": "extra_CHN.csv",
+   "status": "OK",
+   "bytes": 421405,
+   "url": "https://www.football-data.co.uk/new/CHN.csv",
+   "fetched_at": "2026-12-24T18:09:50+00:00"
+  },
+  {
+   "file": "extra_DNK.csv",
+   "status": "OK",
+   "bytes": 394914,
+   "url": "https://www.football-data.co.uk/new/DNK.csv",
+   "fetched_at": "2026-12-24T18:09:50+00:00"
+  },
+  {
+   "file": "extra_FIN.csv",
+   "status": "OK",
+   "bytes": 331639,
+   "url": "https://www.football-data.co.uk/new/FIN.csv",
+   "fetched_at": "2026-12-24T18:09:50+00:00"
+  },
+  {
+   "file": "extra_IRL.csv",
+   "status": "OK",
+   "bytes": 365465,
+   "url": "https://www.football-data.co.uk/new/IRL.csv",
+   "fetched_at": "2026-12-24T18:09:51+00:00"
+  },
+  {
+   "file": "extra_JPN.csv",
+   "status": "OK",
+   "bytes": 622424,
+   "url": "https://www.football-data.co.uk/new/JPN.csv",
+   "fetched_at": "2026-12-24T18:09:51+00:00"
+  },
+  {
+   "file": "extra_MEX.csv",
+   "status": "OK",
+   "bytes": 616242,
+   "url": "https://www.football-data.co.uk/new/MEX.csv",
+   "fetched_at": "2026-12-24T18:09:52+00:00"
+  },
+  {
+   "file": "extra_NOR.csv",
+   "status": "OK",
+   "bytes": 447861,
+   "url": "https://www.football-data.co.uk/new/NOR.csv",
+   "fetched_at": "2026-12-24T18:09:52+00:00"
+  },
+  {
+   "file": "extra_POL.csv",
+   "status": "OK",
+   "bytes": 567090,
+   "url": "https://www.football-data.co.uk/new/POL.csv",
+   "fetched_at": "2026-12-24T18:09:52+00:00"
+  },
+  {
+   "file": "extra_ROU.csv",
+   "status": "OK",
+   "bytes": 581895,
+   "url": "https://www.football-data.co.uk/new/ROU.csv",
+   "fetched_at": "2026-12-24T18:09:52+00:00"
+  },
+  {
+   "file": "extra_RUS.csv",
+   "status": "OK",
+   "bytes": 410931,
+   "url": "https://www.football-data.co.uk/new/RUS.csv",
+   "fetched_at": "2026-12-24T18:09:53+00:00"
+  },
+  {
+   "file": "extra_SWE.csv",
+   "status": "OK",
+   "bytes": 447341,
+   "url": "https://www.football-data.co.uk/new/SWE.csv",
+   "fetched_at": "2026-12-24T18:09:53+00:00"
+  },
+  {
+   "file": "extra_SWZ.csv",
+   "status": "OK",
+   "bytes": 370683,
+   "url": "https://www.football-data.co.uk/new/SWZ.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "extra_USA.csv",
+   "status": "OK",
+   "bytes": 799533,
+   "url": "https://www.football-data.co.uk/new/USA.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fixtures_upcoming.csv",
+   "status": "OK",
+   "bytes": 27623,
+   "url": "https://www.football-data.co.uk/fixtures.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_epl-2026.csv",
+   "status": "OK",
+   "bytes": 24053,
+   "url": "https://fixturedownload.com/download/epl-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_championship-2026.csv",
+   "status": "OK",
+   "bytes": 40364,
+   "url": "https://fixturedownload.com/download/championship-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_efl-league-one-2026.csv",
+   "status": "OK",
+   "bytes": 40710,
+   "url": "https://fixturedownload.com/download/efl-league-one-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_efl-league-two-2026.csv",
+   "status": "OK",
+   "bytes": 40579,
+   "url": "https://fixturedownload.com/download/efl-league-two-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_la-liga-2026.csv",
+   "status": "OK",
+   "bytes": 27570,
+   "url": "https://fixturedownload.com/download/la-liga-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_serie-a-2026.csv",
+   "status": "OK",
+   "bytes": 22919,
+   "url": "https://fixturedownload.com/download/serie-a-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_bundesliga-2026.csv",
+   "status": "OK",
+   "bytes": 23221,
+   "url": "https://fixturedownload.com/download/bundesliga-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_ligue-1-2026.csv",
+   "status": "OK",
+   "bytes": 22835,
+   "url": "https://fixturedownload.com/download/ligue-1-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_ligue-2-2026.csv",
+   "status": "OK",
+   "bytes": 24218,
+   "url": "https://fixturedownload.com/download/ligue-2-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_eredivisie-2026.csv",
+   "status": "OK",
+   "bytes": 21165,
+   "url": "https://fixturedownload.com/download/eredivisie-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_primeira-liga-2026.csv",
+   "status": "OK",
+   "bytes": 24719,
+   "url": "https://fixturedownload.com/download/primeira-liga-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_super-lig-2026.csv",
+   "status": "OK",
+   "bytes": 22087,
+   "url": "https://fixturedownload.com/download/super-lig-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_scottish-premiership-2026.csv",
+   "status": "OK",
+   "bytes": 13778,
+   "url": "https://fixturedownload.com/download/scottish-premiership-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_champions-league-2026.csv",
+   "status": "OK",
+   "bytes": 9548,
+   "url": "https://fixturedownload.com/download/champions-league-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_europa-league-2026.csv",
+   "status": "OK",
+   "bytes": 9758,
+   "url": "https://fixturedownload.com/download/europa-league-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_conference-league-2026.csv",
+   "status": "OK",
+   "bytes": 7344,
+   "url": "https://fixturedownload.com/download/conference-league-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_mls-2026.csv",
+   "status": "OK",
+   "bytes": 40723,
+   "url": "https://fixturedownload.com/download/mls-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_nwsl-2026.csv",
+   "status": "OK",
+   "bytes": 19864,
+   "url": "https://fixturedownload.com/download/nwsl-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_wsl-2026.csv",
+   "status": "OK",
+   "bytes": 13934,
+   "url": "https://fixturedownload.com/download/wsl-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_aleague-men-2026.csv",
+   "status": "OK",
+   "bytes": 11436,
+   "url": "https://fixturedownload.com/download/aleague-men-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_aleague-women-2026.csv",
+   "status": "OK",
+   "bytes": 8601,
+   "url": "https://fixturedownload.com/download/aleague-women-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_australia-cup-2026.csv",
+   "status": "OK",
+   "bytes": 2916,
+   "url": "https://fixturedownload.com/download/australia-cup-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_fifa-world-cup-2026.csv",
+   "status": "OK",
+   "bytes": 7798,
+   "url": "https://fixturedownload.com/download/fifa-world-cup-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_nations-league-2026.csv",
+   "status": "OK",
+   "bytes": 12708,
+   "url": "https://fixturedownload.com/download/nations-league-2026-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  },
+  {
+   "file": "fdf_afc-asian-cup-2027.csv",
+   "status": "OK",
+   "bytes": 4765,
+   "url": "https://fixturedownload.com/download/afc-asian-cup-2027-UTC.csv",
+   "fetched_at": "2026-12-24T18:09:54+00:00"
+  }
+ ]
+}

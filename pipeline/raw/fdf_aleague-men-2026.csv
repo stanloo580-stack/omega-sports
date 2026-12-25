@@ -1,0 +1,157 @@
+Match Number,Round Number,Date,Location,Home Team,Away Team,Result
+1,1,16/10/2026 09:00,Allianz Stadium,Sydney,Western Sydney Wanderers,0 - 0
+2,1,17/10/2026 04:00,Go Media Stadium,Auckland,Melbourne City,3 - 1
+3,1,17/10/2026 06:00,Campbelltown Sports Stadium,Macarthur,Perth Glory,2 - 1
+4,1,17/10/2026 08:40,polytec Stadium,Central Coast Mariners,Newcastle Jets,2 - 2
+5,1,18/10/2026 02:00,Hnry Stadium,Wellington Phoenix,Melbourne Victory,2 - 1
+7,2,23/10/2026 09:00,Suncorp Stadium,Brisbane Roar,Perth Glory,2 - 1
+8,2,24/10/2026 04:00,McDonald Jones Stadium,Newcastle Jets,Macarthur,1 - 1
+9,2,24/10/2026 06:00,CommBank Stadium,Western Sydney Wanderers,Auckland,5 - 2
+10,2,24/10/2026 08:40,AAMI Park,Melbourne Victory,Melbourne City,1 - 1
+11,2,25/10/2026 02:00,Hnry Stadium,Wellington Phoenix,Central Coast Mariners,2 - 0
+12,2,25/10/2026 04:00,Allianz Stadium,Sydney,Adelaide United,2 - 1
+13,3,30/10/2026 09:00,Suncorp Stadium,Brisbane Roar,Auckland,1 - 1
+14,3,31/10/2026 04:00,McDonald Jones Stadium,Newcastle Jets,Wellington Phoenix,0 - 3
+15,3,31/10/2026 06:00,AAMI Park,Melbourne City,Sydney,2 - 1
+16,3,31/10/2026 08:40,Campbelltown Sports Stadium,Macarthur,Western Sydney Wanderers,0 - 0
+17,3,01/11/2026 04:00,AAMI Park,Melbourne Victory,Central Coast Mariners,1 - 1
+18,3,01/11/2026 08:00,HBF Park,Perth Glory,Adelaide United,4 - 0
+19,4,06/11/2026 08:40,Allianz Stadium,Sydney,Central Coast Mariners,4 - 1
+20,4,07/11/2026 04:00,Go Media Stadium,Auckland,Wellington Phoenix,0 - 0
+21,4,07/11/2026 08:40,AAMI Park,Melbourne City,Western Sydney Wanderers,2 - 1
+22,4,07/11/2026 10:45,HBF Park,Perth Glory,Newcastle Jets,2 - 1
+23,4,08/11/2026 04:00,Campbelltown Sports Stadium,Macarthur,Brisbane Roar,1 - 2
+24,4,08/11/2026 06:00,Coopers Stadium,Adelaide United,Melbourne Victory,2 - 2
+25,5,20/11/2026 08:40,CommBank Stadium,Western Sydney Wanderers,Adelaide United,4 - 2
+26,5,21/11/2026 04:00,Go Media Stadium,Auckland,Melbourne Victory,1 - 1
+27,5,21/11/2026 06:00,polytec Stadium,Central Coast Mariners,Perth Glory,0 - 0
+28,5,21/11/2026 08:40,Kayo Stadium,Brisbane Roar,Sydney,0 - 0
+29,5,22/11/2026 02:00,Hnry Stadium,Wellington Phoenix,Macarthur,1 - 2
+30,6,27/11/2026 08:40,Campbelltown Sports Stadium,Macarthur,Melbourne City,2 - 0
+31,6,28/11/2026 08:40,polytec Stadium,Central Coast Mariners,Auckland,2 - 3
+33,7,05/12/2026 08:40,CommBank Stadium,Western Sydney Wanderers,Perth Glory,1 - 0
+32,7,06/12/2026 02:00,Hnry Stadium,Wellington Phoenix,Adelaide United,2 - 1
+34,7,06/12/2026 06:00,Allianz Stadium,Sydney,Melbourne Victory,2 - 2
+35,8,11/12/2026 08:40,Coopers Stadium,Adelaide United,Macarthur,0 - 1
+36,8,11/12/2026 10:45,HBF Park,Perth Glory,Melbourne City,0 - 1
+37,8,12/12/2026 04:00,Go Media Stadium,Auckland,Sydney,0 - 1
+38,8,12/12/2026 06:00,polytec Stadium,Central Coast Mariners,Brisbane Roar,0 - 1
+39,8,12/12/2026 08:40,AAMI Park,Melbourne Victory,Newcastle Jets,2 - 1
+40,8,13/12/2026 08:00,CommBank Stadium,Western Sydney Wanderers,Wellington Phoenix,1 - 6
+6,9,15/12/2026 08:30,Coopers Stadium,Adelaide United,Brisbane Roar,0 - 1
+41,9,18/12/2026 08:40,Allianz Stadium,Sydney,Perth Glory,2 - 1
+42,9,19/12/2026 04:00,Hnry Stadium,Wellington Phoenix,Auckland,1 - 3
+43,9,19/12/2026 06:00,Kayo Stadium,Brisbane Roar,Western Sydney Wanderers,0 - 3
+44,9,19/12/2026 08:40,AAMI Park,Melbourne City,Melbourne Victory,0 - 0
+45,9,20/12/2026 08:00,Coopers Stadium,Adelaide United,Newcastle Jets,1 - 1
+46,9,21/12/2026 08:00,Campbelltown Sports Stadium,Macarthur,Central Coast Mariners,2 - 3
+47,10,26/12/2026 08:40,CommBank Stadium,Western Sydney Wanderers,Newcastle Jets,
+48,10,27/12/2026 07:00,AAMI Park,Melbourne City,Auckland,
+49,10,27/12/2026 09:00,Coopers Stadium,Adelaide United,Central Coast Mariners,
+50,10,28/12/2026 08:00,Allianz Stadium,Sydney,Macarthur,
+51,10,29/12/2026 08:00,AAMI Park,Melbourne Victory,Wellington Phoenix,
+52,10,30/12/2026 08:40,Kayo Stadium,Brisbane Roar,Perth Glory,
+53,11,31/12/2026 08:00,polytec Stadium,Central Coast Mariners,Melbourne City,
+54,11,01/01/2027 04:00,Go Media Stadium,Auckland,Adelaide United,
+55,11,01/01/2027 08:00,CommBank Stadium,Western Sydney Wanderers,Macarthur,
+56,11,02/01/2027 04:00,Hnry Stadium,Wellington Phoenix,Newcastle Jets,
+57,11,02/01/2027 08:40,Allianz Stadium,Sydney,Brisbane Roar,
+58,11,03/01/2027 06:00,AAMI Park,Melbourne Victory,Perth Glory,
+59,12,08/01/2027 08:40,polytec Stadium,Central Coast Mariners,Western Sydney Wanderers,
+60,12,08/01/2027 10:45,HBF Park,Perth Glory,Macarthur,
+61,12,09/01/2027 06:00,McDonald Jones Stadium,Newcastle Jets,Auckland,
+62,12,09/01/2027 07:00,Kayo Stadium,Brisbane Roar,Melbourne Victory,
+63,12,09/01/2027 08:40,Coopers Stadium,Adelaide United,Sydney,
+64,12,10/01/2027 06:00,AAMI Park,Melbourne City,Wellington Phoenix,
+65,13,14/01/2027 08:40,Campbelltown Sports Stadium,Macarthur,Wellington Phoenix,
+66,13,15/01/2027 08:40,AAMI Park,Melbourne Victory,Auckland,
+67,13,16/01/2027 06:00,AAMI Park,Melbourne City,Brisbane Roar,
+68,13,16/01/2027 08:40,Allianz Stadium,Sydney,Newcastle Jets,
+69,13,16/01/2027 10:45,HBF Park,Perth Glory,Central Coast Mariners,
+70,13,17/01/2027 06:00,Coopers Stadium,Adelaide United,Western Sydney Wanderers,
+71,13,19/01/2027 08:00,McDonald Jones Stadium,Newcastle Jets,Melbourne City,
+72,14,22/01/2027 08:40,CommBank Stadium,Western Sydney Wanderers,Melbourne City,
+73,14,23/01/2027 06:00,Kayo Stadium,Brisbane Roar,Wellington Phoenix,
+74,14,23/01/2027 08:40,McDonald Jones Stadium,Newcastle Jets,Central Coast Mariners,
+75,14,24/01/2027 02:00,Go Media Stadium,Auckland,Perth Glory,
+76,14,25/01/2027 08:00,Campbelltown Sports Stadium,Macarthur,Adelaide United,
+77,14,26/01/2027 06:00,AAMI Park,Melbourne Victory,Sydney,
+78,15,29/01/2027 08:40,Coopers Stadium,Adelaide United,Melbourne City,
+79,15,30/01/2027 04:00,Hnry Stadium,Wellington Phoenix,Perth Glory,
+80,15,30/01/2027 06:00,McDonald Jones Stadium,Newcastle Jets,Melbourne Victory,
+81,15,30/01/2027 08:40,CommBank Stadium,Western Sydney Wanderers,Sydney,
+82,15,31/01/2027 02:00,Go Media Stadium,Auckland,Brisbane Roar,
+83,15,31/01/2027 06:00,polytec Stadium,Central Coast Mariners,Macarthur,
+84,16,05/02/2027 08:40,McDonald Jones Stadium,Newcastle Jets,Perth Glory,
+85,16,06/02/2027 04:00,One New Zealand Stadium,Wellington Phoenix,Western Sydney Wanderers,
+86,16,06/02/2027 06:00,Campbelltown Sports Stadium,Macarthur,Auckland,
+87,16,06/02/2027 08:40,Coopers Stadium,Adelaide United,Melbourne Victory,
+88,16,07/02/2027 06:00,Allianz Stadium,Sydney,Melbourne City,
+89,16,07/02/2027 07:00,Kayo Stadium,Brisbane Roar,Central Coast Mariners,
+90,17,13/02/2027 04:00,Go Media Stadium,Auckland,Wellington Phoenix,
+91,17,13/02/2027 06:00,McDonald Jones Stadium,Newcastle Jets,Brisbane Roar,
+92,17,13/02/2027 08:40,AAMI Park,Melbourne City,Central Coast Mariners,
+93,17,14/02/2027 06:00,AAMI Park,Melbourne Victory,Western Sydney Wanderers,
+94,18,19/02/2027 09:00,Suncorp Stadium,Brisbane Roar,Macarthur,
+95,18,20/02/2027 09:00,HBF Park,Perth Glory,Sydney,
+96,18,21/02/2027 06:00,McDonald Jones Stadium,Newcastle Jets,Adelaide United,
+97,19,26/02/2027 08:40,McDonald Jones Stadium,Newcastle Jets,Western Sydney Wanderers,
+98,19,27/02/2027 06:00,Allianz Stadium,Sydney,Auckland,
+99,19,27/02/2027 08:40,AAMI Park,Melbourne Victory,Macarthur,
+100,19,27/02/2027 10:45,HBF Park,Perth Glory,Brisbane Roar,
+101,19,28/02/2027 04:00,polytec Stadium,Central Coast Mariners,Adelaide United,
+102,19,28/02/2027 05:00,AAMI Park,Melbourne City,Wellington Phoenix,
+103,20,05/03/2027 08:40,Coopers Stadium,Adelaide United,Perth Glory,
+104,20,06/03/2027 04:00,Hnry Stadium,Wellington Phoenix,Sydney,
+105,20,06/03/2027 06:00,Campbelltown Sports Stadium,Macarthur,Newcastle Jets,
+106,20,06/03/2027 08:40,AAMI Park,Melbourne Victory,Melbourne City,
+107,20,07/03/2027 02:00,Go Media Stadium,Auckland,Central Coast Mariners,
+108,20,07/03/2027 04:00,CommBank Stadium,Western Sydney Wanderers,Brisbane Roar,
+109,21,12/03/2027 08:40,CommBank Stadium,Western Sydney Wanderers,Melbourne City,
+110,21,13/03/2027 04:00,Go Media Stadium,Auckland,Newcastle Jets,
+111,21,13/03/2027 06:00,polytec Stadium,Central Coast Mariners,Wellington Phoenix,
+112,21,13/03/2027 08:40,Campbelltown Sports Stadium,Macarthur,Sydney,
+113,21,14/03/2027 06:00,Suncorp Stadium,Brisbane Roar,Adelaide United,
+114,21,14/03/2027 08:00,HBF Park,Perth Glory,Melbourne Victory,
+115,22,19/03/2027 08:40,polytec Stadium,Central Coast Mariners,Perth Glory,
+116,22,20/03/2027 04:00,Hnry Stadium,Wellington Phoenix,Macarthur,
+117,22,20/03/2027 06:00,CommBank Stadium,Western Sydney Wanderers,Auckland,
+118,22,20/03/2027 08:40,McDonald Jones Stadium,Newcastle Jets,Sydney,
+119,22,21/03/2027 04:00,AAMI Park,Melbourne City,Adelaide United,
+120,22,21/03/2027 06:00,Suncorp Stadium,Brisbane Roar,Melbourne Victory,
+121,23,02/04/2027 08:40,Coopers Stadium,Adelaide United,Wellington Phoenix,
+122,23,03/04/2027 06:00,Suncorp Stadium,Brisbane Roar,Melbourne City,
+123,23,03/04/2027 08:40,Allianz Stadium,Sydney,Western Sydney Wanderers,
+124,23,03/04/2027 10:45,HBF Park,Perth Glory,Newcastle Jets,
+125,23,04/04/2027 03:00,Go Media Stadium,Auckland,Macarthur,
+126,23,04/04/2027 05:00,polytec Stadium,Central Coast Mariners,Melbourne Victory,
+127,24,09/04/2027 07:00,Hnry Stadium,Wellington Phoenix,Brisbane Roar,
+128,24,09/04/2027 09:40,AAMI Park,Melbourne City,Macarthur,
+129,24,10/04/2027 07:00,McDonald Jones Stadium,Newcastle Jets,Adelaide United,
+130,24,10/04/2027 09:40,AAMI Park,Melbourne Victory,Sydney,
+131,24,10/04/2027 11:45,HBF Park,Perth Glory,Auckland,
+132,24,11/04/2027 05:00,Helloworld Stadium,Western Sydney Wanderers,Central Coast Mariners,
+133,25,16/04/2027 09:40,AAMI Park,Melbourne City,Perth Glory,
+134,25,17/04/2027 05:00,Hnry Stadium,Wellington Phoenix,Newcastle Jets,
+135,25,17/04/2027 07:00,polytec Stadium,Central Coast Mariners,Sydney,
+136,25,17/04/2027 09:40,AAMI Park,Melbourne Victory,Adelaide United,
+137,25,18/04/2027 03:00,Go Media Stadium,Auckland,Brisbane Roar,
+138,25,18/04/2027 05:00,Campbelltown Sports Stadium,Macarthur,Western Sydney Wanderers,
+139,26,23/04/2027 09:40,Allianz Stadium,Sydney,Auckland,
+140,26,24/04/2027 05:00,Hnry Stadium,Wellington Phoenix,Melbourne City,
+141,26,24/04/2027 09:40,Coopers Stadium,Adelaide United,Brisbane Roar,
+142,26,24/04/2027 11:45,HBF Park,Perth Glory,Western Sydney Wanderers,
+143,26,25/04/2027 05:00,McDonald Jones Stadium,Newcastle Jets,Central Coast Mariners,
+144,26,26/04/2027 09:00,Campbelltown Sports Stadium,Macarthur,Melbourne Victory,
+145,27,30/04/2027 10:00,Suncorp Stadium,Brisbane Roar,Newcastle Jets,
+146,27,30/04/2027 11:45,HBF Park,Perth Glory,Wellington Phoenix,
+147,27,01/05/2027 05:00,AAMI Park,Melbourne City,Central Coast Mariners,
+148,27,01/05/2027 07:00,Coopers Stadium,Adelaide United,Auckland,
+149,27,01/05/2027 09:40,Campbelltown Sports Stadium,Macarthur,Sydney,
+150,27,02/05/2027 05:00,CommBank Stadium,Western Sydney Wanderers,Melbourne Victory,
+151,28,07/05/2027 09:40,Allianz Stadium,Sydney,Wellington Phoenix,
+152,28,07/05/2027 11:45,HBF Park,Perth Glory,Adelaide United,
+153,28,08/05/2027 05:00,Go Media Stadium,Auckland,Western Sydney Wanderers,
+154,28,08/05/2027 07:00,AAMI Park,Melbourne City,Newcastle Jets,
+155,28,08/05/2027 09:40,polytec Stadium,Central Coast Mariners,Macarthur,
+156,28,09/05/2027 05:00,AAMI Park,Melbourne Victory,Brisbane Roar,

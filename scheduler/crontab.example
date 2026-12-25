@@ -1,0 +1,3 @@
+# Refresh providers, rebuild predictions, then republish the built site.
+# Replace /opt/omega with your checkout path.
+*/30 * * * * cd /opt/omega && /usr/bin/python3 -m engine.sync --days-ahead 7 --history-days 45 >> /var/log/omega-sync.log 2>&1

@@ -1,0 +1,307 @@
+Match Number,Round Number,Date,Location,Home Team,Away Team,Result
+1,1,08/08/2026 18:45,Stade de la Libération,US Boulogne CO,AS Nancy Lorraine,0 - 0
+2,1,08/08/2026 18:45,Stade Gabriel-Montpied,Clermont Foot 63,Stade de Reims,0 - 0
+3,1,08/08/2026 18:45,Stade Marcel-Tribut,USL Dunkerque,Grenoble Foot 38,4 - 2
+4,1,08/08/2026 18:45,Stade Saint-Symphorien,FC Metz,En Avant Guingamp,2 - 1
+5,1,08/08/2026 18:45,Stade de la Mosson,Montpellier Hérault SC,Dijon FCO,1 - 1
+6,1,08/08/2026 18:45,Stade de la Beaujoire,FC Nantes,Red Star FC,0 - 1
+7,1,08/08/2026 18:45,Nouste Camp,Pau FC,FC Annecy,0 - 1
+8,1,08/08/2026 18:45,Stade Paul-Lignon,Rodez Aveyron Football,Stade Lavallois MFC,3 - 1
+9,1,08/08/2026 18:45,Stade Auguste-Bonal,FC Sochaux-Montbéliard,AS Saint-Étienne,0 - 3
+10,2,14/08/2026 18:45,Parc des Sports,FC Annecy,Rodez Aveyron Football,2 - 0
+11,2,14/08/2026 18:45,Stade Gaston-Gérard,Dijon FCO,Pau FC,0 - 1
+12,2,14/08/2026 18:45,Stade des Alpes,Grenoble Foot 38,FC Metz,0 - 0
+13,2,14/08/2026 18:45,Stade municipal de Roudourou,En Avant Guingamp,US Boulogne CO,1 - 0
+14,2,14/08/2026 18:45,Stade Francis Le Basser,Stade Lavallois MFC,FC Nantes,2 - 1
+15,2,14/08/2026 18:45,Stade Marcel-Picot,AS Nancy Lorraine,Montpellier Hérault SC,0 - 1
+16,2,14/08/2026 18:45,Stade Bauer,Red Star FC,FC Sochaux-Montbéliard,0 - 0
+17,2,14/08/2026 18:45,Stade Auguste-Delaune,Stade de Reims,USL Dunkerque,3 - 3
+18,2,14/08/2026 18:45,Stade Geoffroy-Guichard,AS Saint-Étienne,Clermont Foot 63,3 - 1
+19,3,21/08/2026 18:00,Stade de la Libération,US Boulogne CO,Red Star FC,1 - 1
+20,3,21/08/2026 18:00,Stade Gabriel-Montpied,Clermont Foot 63,Dijon FCO,1 - 1
+21,3,21/08/2026 18:00,Stade Marcel-Tribut,USL Dunkerque,Montpellier Hérault SC,0 - 1
+22,3,21/08/2026 18:00,Nouste Camp,Pau FC,AS Nancy Lorraine,0 - 1
+23,3,21/08/2026 18:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,En Avant Guingamp,1 - 0
+24,3,22/08/2026 12:00,Stade Saint-Symphorien,FC Metz,Stade Lavallois MFC,1 - 1
+25,3,22/08/2026 12:00,Stade de la Beaujoire,FC Nantes,Rodez Aveyron Football,2 - 5
+26,3,22/08/2026 18:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Grenoble Foot 38,4 - 0
+27,3,24/08/2026 18:45,Stade Auguste-Delaune,Stade de Reims,FC Annecy,3 - 1
+28,4,28/08/2026 18:00,Stade Gabriel-Montpied,Clermont Foot 63,FC Sochaux-Montbéliard,0 - 0
+29,4,28/08/2026 18:00,Stade Francis Le Basser,Stade Lavallois MFC,Grenoble Foot 38,0 - 3
+30,4,28/08/2026 18:00,Stade de la Mosson,Montpellier Hérault SC,US Boulogne CO,0 - 0
+31,4,28/08/2026 18:00,Stade Marcel-Picot,AS Nancy Lorraine,USL Dunkerque,2 - 0
+32,4,28/08/2026 18:00,Stade Paul-Lignon,Rodez Aveyron Football,Pau FC,2 - 2
+33,4,29/08/2026 12:00,Parc des Sports,FC Annecy,FC Metz,1 - 1
+34,4,29/08/2026 12:00,Stade Bauer,Red Star FC,Stade de Reims,1 - 4
+35,4,29/08/2026 18:00,Stade municipal de Roudourou,En Avant Guingamp,FC Nantes,3 - 3
+36,4,31/08/2026 18:45,Stade Gaston-Gérard,Dijon FCO,AS Saint-Étienne,2 - 3
+37,5,04/09/2026 18:00,Stade de la Libération,US Boulogne CO,Dijon FCO,1 - 1
+38,5,04/09/2026 18:00,Stade Marcel-Tribut,USL Dunkerque,Clermont Foot 63,1 - 1
+39,5,04/09/2026 18:00,Stade des Alpes,Grenoble Foot 38,FC Annecy,1 - 2
+40,5,04/09/2026 18:00,Stade Francis Le Basser,Stade Lavallois MFC,Red Star FC,1 - 2
+43,5,04/09/2026 18:00,Nouste Camp,Pau FC,FC Sochaux-Montbéliard,1 - 1
+41,5,05/09/2026 12:00,Stade Saint-Symphorien,FC Metz,Rodez Aveyron Football,4 - 1
+44,5,05/09/2026 12:00,Stade Auguste-Delaune,Stade de Reims,En Avant Guingamp,2 - 2
+45,5,05/09/2026 18:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Montpellier Hérault SC,3 - 1
+42,5,07/09/2026 18:45,Stade de la Beaujoire,FC Nantes,AS Nancy Lorraine,1 - 0
+46,6,11/09/2026 18:00,Stade Gabriel-Montpied,Clermont Foot 63,US Boulogne CO,0 - 0
+47,6,11/09/2026 18:00,Stade Gaston-Gérard,Dijon FCO,Stade Lavallois MFC,3 - 2
+50,6,11/09/2026 18:00,Stade de la Mosson,Montpellier Hérault SC,Pau FC,1 - 0
+51,6,11/09/2026 18:00,Stade Marcel-Picot,AS Nancy Lorraine,Stade de Reims,1 - 2
+53,6,11/09/2026 18:00,Stade Paul-Lignon,Rodez Aveyron Football,Grenoble Foot 38,0 - 1
+49,6,12/09/2026 12:00,Stade municipal de Roudourou,En Avant Guingamp,FC Annecy,2 - 1
+54,6,12/09/2026 12:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,FC Nantes,1 - 0
+48,6,12/09/2026 18:00,Stade Marcel-Tribut,USL Dunkerque,AS Saint-Étienne,2 - 1
+52,6,14/09/2026 18:45,Stade Bauer,Red Star FC,FC Metz,1 - 0
+55,7,18/09/2026 18:00,Parc des Sports,FC Annecy,Dijon FCO,1 - 2
+57,7,18/09/2026 18:00,Stade des Alpes,Grenoble Foot 38,Clermont Foot 63,1 - 1
+59,7,18/09/2026 18:00,Stade Francis Le Basser,Stade Lavallois MFC,FC Sochaux-Montbéliard,1 - 1
+61,7,18/09/2026 18:00,Nouste Camp,Pau FC,USL Dunkerque,2 - 0
+62,7,18/09/2026 18:00,Stade Auguste-Delaune,Stade de Reims,Montpellier Hérault SC,1 - 1
+63,7,18/09/2026 18:00,Stade Paul-Lignon,Rodez Aveyron Football,AS Nancy Lorraine,3 - 4
+56,7,19/09/2026 12:00,Stade de la Libération,US Boulogne CO,FC Nantes,1 - 2
+58,7,19/09/2026 12:00,Stade municipal de Roudourou,En Avant Guingamp,Red Star FC,1 - 3
+60,7,19/09/2026 18:00,Stade Saint-Symphorien,FC Metz,AS Saint-Étienne,2 - 2
+66,8,09/10/2026 18:00,Stade Marcel-Tribut,USL Dunkerque,FC Annecy,0 - 1
+67,8,09/10/2026 18:00,Stade de la Mosson,Montpellier Hérault SC,Grenoble Foot 38,2 - 0
+68,8,09/10/2026 18:00,Stade Marcel-Picot,AS Nancy Lorraine,En Avant Guingamp,1 - 0
+70,8,09/10/2026 18:00,Nouste Camp,Pau FC,Stade Lavallois MFC,3 - 2
+72,8,09/10/2026 18:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,US Boulogne CO,1 - 1
+64,8,10/10/2026 12:00,Stade Gabriel-Montpied,Clermont Foot 63,Red Star FC,2 - 3
+69,8,10/10/2026 12:00,Stade de la Beaujoire,FC Nantes,Stade de Reims,0 - 0
+71,8,10/10/2026 18:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Rodez Aveyron Football,2 - 0
+65,8,12/10/2026 18:45,Stade Gaston-Gérard,Dijon FCO,FC Metz,4 - 2
+73,9,16/10/2026 18:00,Parc des Sports,FC Annecy,AS Nancy Lorraine,1 - 2
+74,9,16/10/2026 18:00,Stade des Alpes,Grenoble Foot 38,US Boulogne CO,0 - 2
+75,9,16/10/2026 18:00,Stade municipal de Roudourou,En Avant Guingamp,Pau FC,1 - 2
+76,9,16/10/2026 18:00,Stade Francis Le Basser,Stade Lavallois MFC,Clermont Foot 63,3 - 3
+80,9,16/10/2026 18:00,Stade Auguste-Delaune,Stade de Reims,Dijon FCO,4 - 2
+77,9,17/10/2026 12:00,Stade Saint-Symphorien,FC Metz,FC Sochaux-Montbéliard,3 - 2
+78,9,17/10/2026 12:00,Stade de la Beaujoire,FC Nantes,USL Dunkerque,2 - 3
+79,9,17/10/2026 18:00,Stade Bauer,Red Star FC,AS Saint-Étienne,0 - 1
+81,9,19/10/2026 18:45,Stade Paul-Lignon,Rodez Aveyron Football,Montpellier Hérault SC,0 - 3
+83,10,23/10/2026 18:00,Stade Gabriel-Montpied,Clermont Foot 63,En Avant Guingamp,0 - 2
+85,10,23/10/2026 18:00,Stade Marcel-Tribut,USL Dunkerque,FC Metz,1 - 1
+87,10,23/10/2026 18:00,Stade Marcel-Picot,AS Nancy Lorraine,Stade Lavallois MFC,1 - 0
+88,10,23/10/2026 18:00,Nouste Camp,Pau FC,Grenoble Foot 38,2 - 1
+90,10,23/10/2026 18:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,FC Annecy,1 - 3
+84,10,24/10/2026 12:00,Stade Gaston-Gérard,Dijon FCO,Rodez Aveyron Football,1 - 2
+89,10,24/10/2026 18:45,Stade Geoffroy-Guichard,AS Saint-Étienne,FC Nantes,1 - 0
+82,10,26/10/2026 19:45,Stade de la Libération,US Boulogne CO,Stade de Reims,1 - 1
+86,10,26/10/2026 19:45,Stade de la Mosson,Montpellier Hérault SC,Red Star FC,2 - 1
+92,11,30/10/2026 19:00,Stade des Alpes,Grenoble Foot 38,Dijon FCO,1 - 3
+94,11,30/10/2026 19:00,Stade Francis Le Basser,Stade Lavallois MFC,US Boulogne CO,1 - 0
+95,11,30/10/2026 19:00,Stade Saint-Symphorien,FC Metz,Pau FC,1 - 3
+96,11,30/10/2026 19:00,Stade de la Beaujoire,FC Nantes,Clermont Foot 63,1 - 1
+99,11,30/10/2026 19:00,Stade Paul-Lignon,Rodez Aveyron Football,USL Dunkerque,1 - 0
+91,11,31/10/2026 13:00,Parc des Sports,FC Annecy,Montpellier Hérault SC,0 - 3
+93,11,31/10/2026 19:00,Stade municipal de Roudourou,En Avant Guingamp,AS Saint-Étienne,3 - 0
+97,11,02/11/2026 19:45,Stade Bauer,Red Star FC,AS Nancy Lorraine,1 - 4
+98,11,02/11/2026 19:45,Stade Auguste-Delaune,Stade de Reims,FC Sochaux-Montbéliard,2 - 0
+100,12,06/11/2026 19:00,Stade de la Libération,US Boulogne CO,FC Annecy,3 - 0
+102,12,06/11/2026 19:00,Stade Gaston-Gérard,Dijon FCO,Red Star FC,1 - 0
+103,12,06/11/2026 19:00,Stade Marcel-Tribut,USL Dunkerque,En Avant Guingamp,3 - 0
+104,12,06/11/2026 19:00,Stade des Alpes,Grenoble Foot 38,Stade de Reims,3 - 2
+105,12,06/11/2026 19:00,Stade de la Mosson,Montpellier Hérault SC,FC Metz,2 - 3
+106,12,06/11/2026 19:00,Stade Marcel-Picot,AS Nancy Lorraine,FC Sochaux-Montbéliard,1 - 0
+101,12,07/11/2026 13:00,Stade Gabriel-Montpied,Clermont Foot 63,Rodez Aveyron Football,1 - 0
+107,12,07/11/2026 19:00,Nouste Camp,Pau FC,FC Nantes,0 - 2
+108,12,07/11/2026 19:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Stade Lavallois MFC,2 - 0
+109,13,20/11/2026 19:00,Parc des Sports,FC Annecy,Clermont Foot 63,4 - 2
+110,13,20/11/2026 19:00,Stade municipal de Roudourou,En Avant Guingamp,Rodez Aveyron Football,1 - 3
+112,13,20/11/2026 19:00,Stade Saint-Symphorien,FC Metz,US Boulogne CO,2 - 1
+113,13,20/11/2026 19:00,Stade Marcel-Picot,AS Nancy Lorraine,Dijon FCO,1 - 0
+115,13,20/11/2026 19:00,Stade Bauer,Red Star FC,Pau FC,2 - 1
+111,13,21/11/2026 13:00,Stade Francis Le Basser,Stade Lavallois MFC,Montpellier Hérault SC,1 - 0
+116,13,21/11/2026 19:00,Stade Auguste-Delaune,Stade de Reims,AS Saint-Étienne,0 - 1
+114,13,23/11/2026 19:45,Stade de la Beaujoire,FC Nantes,Grenoble Foot 38,1 - 0
+117,13,23/11/2026 19:45,Stade Auguste-Bonal,FC Sochaux-Montbéliard,USL Dunkerque,2 - 3
+118,14,04/12/2026 19:00,Parc des Sports,FC Annecy,Stade Lavallois MFC,3 - 3
+119,14,04/12/2026 19:00,Stade de la Libération,US Boulogne CO,Pau FC,4 - 3
+120,14,04/12/2026 19:00,Stade Gabriel-Montpied,Clermont Foot 63,FC Metz,0 - 3
+121,14,04/12/2026 19:00,Stade Gaston-Gérard,Dijon FCO,FC Sochaux-Montbéliard,0 - 0
+123,14,04/12/2026 19:00,Stade des Alpes,Grenoble Foot 38,En Avant Guingamp,1 - 2
+124,14,04/12/2026 19:00,Stade de la Mosson,Montpellier Hérault SC,FC Nantes,1 - 1
+122,14,05/12/2026 13:00,Stade Marcel-Tribut,USL Dunkerque,Red Star FC,3 - 2
+126,14,05/12/2026 19:45,Stade Geoffroy-Guichard,AS Saint-Étienne,AS Nancy Lorraine,0 - 0
+125,14,07/12/2026 19:45,Stade Paul-Lignon,Rodez Aveyron Football,Stade de Reims,0 - 1
+127,15,11/12/2026 19:00,Stade de la Libération,US Boulogne CO,Rodez Aveyron Football,3 - 2
+128,15,11/12/2026 19:00,Stade municipal de Roudourou,En Avant Guingamp,Dijon FCO,0 - 1
+129,15,11/12/2026 19:00,Stade Francis Le Basser,Stade Lavallois MFC,USL Dunkerque,2 - 4
+131,15,11/12/2026 19:00,Stade Marcel-Picot,AS Nancy Lorraine,Clermont Foot 63,1 - 1
+132,15,11/12/2026 19:00,Stade de la Beaujoire,FC Nantes,FC Annecy,2 - 2
+133,15,12/12/2026 13:00,Nouste Camp,Pau FC,AS Saint-Étienne,3 - 3
+134,15,12/12/2026 13:00,Stade Bauer,Red Star FC,Grenoble Foot 38,1 - 0
+130,15,12/12/2026 19:00,Stade Saint-Symphorien,FC Metz,Stade de Reims,1 - 2
+135,15,14/12/2026 19:45,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Montpellier Hérault SC,0 - 0
+137,16,02/01/2027 18:00,Stade Gabriel-Montpied,Clermont Foot 63,Pau FC,
+138,16,02/01/2027 18:00,Stade Gaston-Gérard,Dijon FCO,FC Nantes,
+139,16,02/01/2027 18:00,Stade Marcel-Tribut,USL Dunkerque,US Boulogne CO,
+140,16,02/01/2027 18:00,Stade des Alpes,Grenoble Foot 38,FC Sochaux-Montbéliard,
+142,16,02/01/2027 18:00,Stade de la Mosson,Montpellier Hérault SC,En Avant Guingamp,
+144,16,02/01/2027 18:00,Stade Paul-Lignon,Rodez Aveyron Football,Red Star FC,
+136,16,04/01/2027 19:45,Parc des Sports,FC Annecy,AS Saint-Étienne,
+141,16,04/01/2027 19:45,Stade Saint-Symphorien,FC Metz,AS Nancy Lorraine,
+143,16,04/01/2027 19:45,Stade Auguste-Delaune,Stade de Reims,Stade Lavallois MFC,
+145,17,15/01/2027 19:00,Stade Gaston-Gérard,Dijon FCO,USL Dunkerque,
+146,17,15/01/2027 19:00,Stade Francis Le Basser,Stade Lavallois MFC,En Avant Guingamp,
+147,17,15/01/2027 19:00,Stade de la Mosson,Montpellier Hérault SC,Clermont Foot 63,
+148,17,15/01/2027 19:00,Stade Marcel-Picot,AS Nancy Lorraine,Grenoble Foot 38,
+153,17,15/01/2027 19:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Rodez Aveyron Football,
+149,17,16/01/2027 13:00,Stade de la Beaujoire,FC Nantes,FC Metz,
+151,17,16/01/2027 13:00,Stade Bauer,Red Star FC,FC Annecy,
+152,17,16/01/2027 19:00,Stade Geoffroy-Guichard,AS Saint-Étienne,US Boulogne CO,
+150,17,18/01/2027 19:45,Nouste Camp,Pau FC,Stade de Reims,
+154,18,22/01/2027 19:00,Stade de la Libération,US Boulogne CO,FC Sochaux-Montbéliard,
+156,18,22/01/2027 19:00,Stade Marcel-Tribut,USL Dunkerque,FC Nantes,
+157,18,22/01/2027 19:00,Stade des Alpes,Grenoble Foot 38,Montpellier Hérault SC,
+159,18,22/01/2027 19:00,Stade Francis Le Basser,Stade Lavallois MFC,Pau FC,
+162,18,22/01/2027 19:00,Stade Paul-Lignon,Rodez Aveyron Football,FC Annecy,
+160,18,23/01/2027 13:00,Stade Saint-Symphorien,FC Metz,Dijon FCO,
+161,18,23/01/2027 13:00,Stade Auguste-Delaune,Stade de Reims,Red Star FC,
+155,18,23/01/2027 19:00,Stade Gabriel-Montpied,Clermont Foot 63,AS Saint-Étienne,
+158,18,25/01/2027 19:45,Stade municipal de Roudourou,En Avant Guingamp,AS Nancy Lorraine,
+163,19,29/01/2027 19:00,Parc des Sports,FC Annecy,Grenoble Foot 38,
+164,19,29/01/2027 19:00,Stade Gaston-Gérard,Dijon FCO,Clermont Foot 63,
+165,19,29/01/2027 19:00,Stade de la Mosson,Montpellier Hérault SC,Rodez Aveyron Football,
+168,19,29/01/2027 19:00,Nouste Camp,Pau FC,FC Metz,
+169,19,29/01/2027 19:00,Stade Bauer,Red Star FC,Stade Lavallois MFC,
+171,19,29/01/2027 19:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Stade de Reims,
+166,19,30/01/2027 13:00,Stade Marcel-Picot,AS Nancy Lorraine,US Boulogne CO,
+167,19,30/01/2027 13:00,Stade de la Beaujoire,FC Nantes,En Avant Guingamp,
+170,19,30/01/2027 19:00,Stade Geoffroy-Guichard,AS Saint-Étienne,USL Dunkerque,
+172,20,04/02/2027 23:00,Stade de la Libération,US Boulogne CO,Clermont Foot 63,
+173,20,04/02/2027 23:00,Stade des Alpes,Grenoble Foot 38,AS Saint-Étienne,
+174,20,04/02/2027 23:00,Stade municipal de Roudourou,En Avant Guingamp,USL Dunkerque,
+175,20,04/02/2027 23:00,Stade Francis Le Basser,Stade Lavallois MFC,Dijon FCO,
+176,20,04/02/2027 23:00,Stade Saint-Symphorien,FC Metz,FC Annecy,
+177,20,04/02/2027 23:00,Stade Bauer,Red Star FC,Montpellier Hérault SC,
+178,20,04/02/2027 23:00,Stade Auguste-Delaune,Stade de Reims,AS Nancy Lorraine,
+179,20,04/02/2027 23:00,Stade Paul-Lignon,Rodez Aveyron Football,FC Nantes,
+180,20,04/02/2027 23:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Pau FC,
+181,21,12/02/2027 19:00,Parc des Sports,FC Annecy,FC Sochaux-Montbéliard,
+182,21,12/02/2027 19:00,Stade Gabriel-Montpied,Clermont Foot 63,Stade Lavallois MFC,
+183,21,12/02/2027 19:00,Stade Gaston-Gérard,Dijon FCO,Grenoble Foot 38,
+186,21,12/02/2027 19:00,Stade Marcel-Picot,AS Nancy Lorraine,Red Star FC,
+188,21,12/02/2027 19:00,Stade Paul-Lignon,Rodez Aveyron Football,En Avant Guingamp,
+185,21,13/02/2027 13:00,Stade de la Mosson,Montpellier Hérault SC,Stade de Reims,
+187,21,13/02/2027 13:00,Stade de la Beaujoire,FC Nantes,US Boulogne CO,
+189,21,13/02/2027 19:00,Stade Geoffroy-Guichard,AS Saint-Étienne,FC Metz,
+184,21,15/02/2027 19:45,Stade Marcel-Tribut,USL Dunkerque,Pau FC,
+190,22,18/02/2027 23:00,Stade de la Libération,US Boulogne CO,AS Saint-Étienne,
+191,22,18/02/2027 23:00,Stade Marcel-Tribut,USL Dunkerque,AS Nancy Lorraine,
+192,22,18/02/2027 23:00,Stade des Alpes,Grenoble Foot 38,Rodez Aveyron Football,
+193,22,18/02/2027 23:00,Stade municipal de Roudourou,En Avant Guingamp,Clermont Foot 63,
+194,22,18/02/2027 23:00,Stade Francis Le Basser,Stade Lavallois MFC,FC Annecy,
+195,22,18/02/2027 23:00,Stade Saint-Symphorien,FC Metz,Montpellier Hérault SC,
+196,22,18/02/2027 23:00,Nouste Camp,Pau FC,Red Star FC,
+197,22,18/02/2027 23:00,Stade Auguste-Delaune,Stade de Reims,FC Nantes,
+198,22,18/02/2027 23:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Dijon FCO,
+199,23,25/02/2027 23:00,Parc des Sports,FC Annecy,Stade de Reims,
+200,23,25/02/2027 23:00,Stade Gabriel-Montpied,Clermont Foot 63,USL Dunkerque,
+201,23,25/02/2027 23:00,Stade Gaston-Gérard,Dijon FCO,AS Nancy Lorraine,
+202,23,25/02/2027 23:00,Stade Saint-Symphorien,FC Metz,Grenoble Foot 38,
+203,23,25/02/2027 23:00,Stade de la Mosson,Montpellier Hérault SC,Stade Lavallois MFC,
+204,23,25/02/2027 23:00,Stade de la Beaujoire,FC Nantes,Pau FC,
+205,23,25/02/2027 23:00,Stade Bauer,Red Star FC,En Avant Guingamp,
+206,23,25/02/2027 23:00,Stade Paul-Lignon,Rodez Aveyron Football,US Boulogne CO,
+207,23,25/02/2027 23:00,Stade Geoffroy-Guichard,AS Saint-Étienne,FC Sochaux-Montbéliard,
+208,24,04/03/2027 23:00,Stade de la Libération,US Boulogne CO,Stade Lavallois MFC,
+209,24,04/03/2027 23:00,Stade Marcel-Tribut,USL Dunkerque,Dijon FCO,
+210,24,04/03/2027 23:00,Stade des Alpes,Grenoble Foot 38,Red Star FC,
+211,24,04/03/2027 23:00,Stade de la Mosson,Montpellier Hérault SC,FC Annecy,
+212,24,04/03/2027 23:00,Stade Marcel-Picot,AS Nancy Lorraine,FC Nantes,
+213,24,04/03/2027 23:00,Nouste Camp,Pau FC,Clermont Foot 63,
+214,24,04/03/2027 23:00,Stade Auguste-Delaune,Stade de Reims,Rodez Aveyron Football,
+215,24,04/03/2027 23:00,Stade Geoffroy-Guichard,AS Saint-Étienne,En Avant Guingamp,
+216,24,04/03/2027 23:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,FC Metz,
+217,25,11/03/2027 23:00,Parc des Sports,FC Annecy,US Boulogne CO,
+218,25,11/03/2027 23:00,Stade Gabriel-Montpied,Clermont Foot 63,Montpellier Hérault SC,
+219,25,11/03/2027 23:00,Stade municipal de Roudourou,En Avant Guingamp,Grenoble Foot 38,
+220,25,11/03/2027 23:00,Stade Francis Le Basser,Stade Lavallois MFC,Stade de Reims,
+221,25,11/03/2027 23:00,Stade Saint-Symphorien,FC Metz,USL Dunkerque,
+222,25,11/03/2027 23:00,Stade Marcel-Picot,AS Nancy Lorraine,Pau FC,
+223,25,11/03/2027 23:00,Stade de la Beaujoire,FC Nantes,AS Saint-Étienne,
+224,25,11/03/2027 23:00,Stade Bauer,Red Star FC,Dijon FCO,
+225,25,11/03/2027 23:00,Stade Paul-Lignon,Rodez Aveyron Football,FC Sochaux-Montbéliard,
+226,26,18/03/2027 23:00,Stade de la Libération,US Boulogne CO,FC Metz,
+227,26,18/03/2027 23:00,Stade Gaston-Gérard,Dijon FCO,FC Annecy,
+228,26,18/03/2027 23:00,Stade Marcel-Tribut,USL Dunkerque,Rodez Aveyron Football,
+229,26,18/03/2027 23:00,Stade des Alpes,Grenoble Foot 38,FC Nantes,
+230,26,18/03/2027 23:00,Stade municipal de Roudourou,En Avant Guingamp,Stade Lavallois MFC,
+231,26,18/03/2027 23:00,Nouste Camp,Pau FC,Montpellier Hérault SC,
+232,26,18/03/2027 23:00,Stade Auguste-Delaune,Stade de Reims,Clermont Foot 63,
+233,26,18/03/2027 23:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Red Star FC,
+234,26,18/03/2027 23:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,AS Nancy Lorraine,
+235,27,01/04/2027 22:00,Parc des Sports,FC Annecy,En Avant Guingamp,
+236,27,01/04/2027 22:00,Stade Gabriel-Montpied,Clermont Foot 63,Grenoble Foot 38,
+237,27,01/04/2027 22:00,Stade Francis Le Basser,Stade Lavallois MFC,FC Metz,
+238,27,01/04/2027 22:00,Stade de la Mosson,Montpellier Hérault SC,USL Dunkerque,
+239,27,01/04/2027 22:00,Stade Marcel-Picot,AS Nancy Lorraine,AS Saint-Étienne,
+240,27,01/04/2027 22:00,Stade de la Beaujoire,FC Nantes,FC Sochaux-Montbéliard,
+241,27,01/04/2027 22:00,Stade Bauer,Red Star FC,US Boulogne CO,
+242,27,01/04/2027 22:00,Stade Auguste-Delaune,Stade de Reims,Pau FC,
+243,27,01/04/2027 22:00,Stade Paul-Lignon,Rodez Aveyron Football,Dijon FCO,
+244,28,08/04/2027 22:00,Stade de la Libération,US Boulogne CO,Grenoble Foot 38,
+245,28,08/04/2027 22:00,Stade Gabriel-Montpied,Clermont Foot 63,AS Nancy Lorraine,
+246,28,08/04/2027 22:00,Stade Gaston-Gérard,Dijon FCO,Stade de Reims,
+247,28,08/04/2027 22:00,Stade Marcel-Tribut,USL Dunkerque,Stade Lavallois MFC,
+248,28,08/04/2027 22:00,Stade municipal de Roudourou,En Avant Guingamp,Montpellier Hérault SC,
+249,28,08/04/2027 22:00,Stade Saint-Symphorien,FC Metz,FC Nantes,
+250,28,08/04/2027 22:00,Nouste Camp,Pau FC,Rodez Aveyron Football,
+251,28,08/04/2027 22:00,Stade Geoffroy-Guichard,AS Saint-Étienne,FC Annecy,
+252,28,08/04/2027 22:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Red Star FC,
+253,29,15/04/2027 22:00,Parc des Sports,FC Annecy,USL Dunkerque,
+254,29,15/04/2027 22:00,Stade Gaston-Gérard,Dijon FCO,En Avant Guingamp,
+255,29,15/04/2027 22:00,Stade des Alpes,Grenoble Foot 38,AS Nancy Lorraine,
+256,29,15/04/2027 22:00,Stade Francis Le Basser,Stade Lavallois MFC,AS Saint-Étienne,
+257,29,15/04/2027 22:00,Stade de la Mosson,Montpellier Hérault SC,FC Sochaux-Montbéliard,
+258,29,15/04/2027 22:00,Nouste Camp,Pau FC,US Boulogne CO,
+259,29,15/04/2027 22:00,Stade Bauer,Red Star FC,FC Nantes,
+260,29,15/04/2027 22:00,Stade Auguste-Delaune,Stade de Reims,FC Metz,
+261,29,15/04/2027 22:00,Stade Paul-Lignon,Rodez Aveyron Football,Clermont Foot 63,
+262,30,22/04/2027 22:00,Stade de la Libération,US Boulogne CO,USL Dunkerque,
+263,30,22/04/2027 22:00,Stade des Alpes,Grenoble Foot 38,Pau FC,
+264,30,22/04/2027 22:00,Stade municipal de Roudourou,En Avant Guingamp,Stade de Reims,
+265,30,22/04/2027 22:00,Stade Saint-Symphorien,FC Metz,Clermont Foot 63,
+266,30,22/04/2027 22:00,Stade Marcel-Picot,AS Nancy Lorraine,FC Annecy,
+267,30,22/04/2027 22:00,Stade de la Beaujoire,FC Nantes,Montpellier Hérault SC,
+268,30,22/04/2027 22:00,Stade Bauer,Red Star FC,Rodez Aveyron Football,
+269,30,22/04/2027 22:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Dijon FCO,
+270,30,22/04/2027 22:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Stade Lavallois MFC,
+271,31,29/04/2027 22:00,Parc des Sports,FC Annecy,Red Star FC,
+272,31,29/04/2027 22:00,Stade Gabriel-Montpied,Clermont Foot 63,FC Nantes,
+273,31,29/04/2027 22:00,Stade Gaston-Gérard,Dijon FCO,US Boulogne CO,
+274,31,29/04/2027 22:00,Stade Marcel-Tribut,USL Dunkerque,FC Sochaux-Montbéliard,
+275,31,29/04/2027 22:00,Stade Francis Le Basser,Stade Lavallois MFC,AS Nancy Lorraine,
+276,31,29/04/2027 22:00,Stade de la Mosson,Montpellier Hérault SC,AS Saint-Étienne,
+277,31,29/04/2027 22:00,Nouste Camp,Pau FC,En Avant Guingamp,
+278,31,29/04/2027 22:00,Stade Auguste-Delaune,Stade de Reims,Grenoble Foot 38,
+279,31,29/04/2027 22:00,Stade Paul-Lignon,Rodez Aveyron Football,FC Metz,
+280,32,06/05/2027 22:00,Parc des Sports,FC Annecy,Pau FC,
+281,32,06/05/2027 22:00,Stade de la Libération,US Boulogne CO,Montpellier Hérault SC,
+282,32,06/05/2027 22:00,Stade des Alpes,Grenoble Foot 38,Stade Lavallois MFC,
+283,32,06/05/2027 22:00,Stade municipal de Roudourou,En Avant Guingamp,FC Metz,
+284,32,06/05/2027 22:00,Stade Marcel-Picot,AS Nancy Lorraine,Rodez Aveyron Football,
+285,32,06/05/2027 22:00,Stade de la Beaujoire,FC Nantes,Dijon FCO,
+286,32,06/05/2027 22:00,Stade Bauer,Red Star FC,USL Dunkerque,
+287,32,06/05/2027 22:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Stade de Reims,
+288,32,06/05/2027 22:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Clermont Foot 63,
+289,33,13/05/2027 22:00,Stade de la Libération,US Boulogne CO,En Avant Guingamp,
+290,33,13/05/2027 22:00,Stade Gabriel-Montpied,Clermont Foot 63,FC Annecy,
+291,33,13/05/2027 22:00,Stade Marcel-Tribut,USL Dunkerque,Stade de Reims,
+292,33,13/05/2027 22:00,Stade Saint-Symphorien,FC Metz,Red Star FC,
+293,33,13/05/2027 22:00,Stade de la Mosson,Montpellier Hérault SC,AS Nancy Lorraine,
+294,33,13/05/2027 22:00,Stade de la Beaujoire,FC Nantes,Stade Lavallois MFC,
+295,33,13/05/2027 22:00,Nouste Camp,Pau FC,Dijon FCO,
+296,33,13/05/2027 22:00,Stade Paul-Lignon,Rodez Aveyron Football,AS Saint-Étienne,
+297,33,13/05/2027 22:00,Stade Auguste-Bonal,FC Sochaux-Montbéliard,Grenoble Foot 38,
+298,34,21/05/2027 22:00,Parc des Sports,FC Annecy,FC Nantes,
+299,34,21/05/2027 22:00,Stade Gaston-Gérard,Dijon FCO,Montpellier Hérault SC,
+300,34,21/05/2027 22:00,Stade des Alpes,Grenoble Foot 38,USL Dunkerque,
+301,34,21/05/2027 22:00,Stade municipal de Roudourou,En Avant Guingamp,FC Sochaux-Montbéliard,
+302,34,21/05/2027 22:00,Stade Francis Le Basser,Stade Lavallois MFC,Rodez Aveyron Football,
+303,34,21/05/2027 22:00,Stade Marcel-Picot,AS Nancy Lorraine,FC Metz,
+304,34,21/05/2027 22:00,Stade Bauer,Red Star FC,Clermont Foot 63,
+305,34,21/05/2027 22:00,Stade Auguste-Delaune,Stade de Reims,US Boulogne CO,
+306,34,21/05/2027 22:00,Stade Geoffroy-Guichard,AS Saint-Étienne,Pau FC,
