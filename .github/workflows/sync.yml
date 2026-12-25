@@ -1,0 +1,57 @@
+name: Sync and Deploy Omega
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Enable pnpm
+        run: corepack enable && corepack prepare pnpm@latest --activate
+      - name: Install Python dependencies
+        run: pip install requests
+      - name: Run engine sync
+        env:
+          FOOTBALLDATA_ORG_KEY: ${{ secrets.FOOTBALLDATA_ORG_KEY }}
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python3 -m engine.sync
+        continue-on-error: true
+      - name: Export 3.0 JSON files
+        run: python3 -m engine.export
+      - name: Build football pipeline JSON
+        run: python3 -m pipeline.build_data
+      - name: Merge multisport data
+        run: python3 -m engine.merge_multisport
+      - name: Install JS dependencies
+        run: pnpm install --no-frozen-lockfile
+      - name: Build production site
+        run: pnpm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
