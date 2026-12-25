@@ -20,8 +20,8 @@ def norm(it):
         "co": it.get("country") or "",
         "ct": "",
         "ko": it.get("kickoff_utc") or "",
-        "h": "",
-        "a": "",
+        "h": it.get("home_name") or "",
+        "a": it.get("away_name") or "",
         "hn": it.get("home_name") or "",
         "an": it.get("away_name") or "",
         "st": it.get("status") or "SCHEDULED",
@@ -32,12 +32,18 @@ def norm(it):
         "sp": it.get("sport") or "",
         "prov": "omega-db",
         "mdl": {
-            "p": {"h": ph, "d": pd, "a": pa},
+            "p": {"h": ph, "d": pd, "a": pa, "over": {}},
             "over": {},
             "btts": None,
+            "cs": [],
+            "margins": {},
+            "has_odds": False,
+            "tags": [],
+            "lh": None,
+            "la": None,
+            "conf": it.get("confidence") or "LOW",
+            "sample": 0,
         },
-        "lh": None,
-        "la": None,
         "conf": it.get("confidence") or "LOW",
         "sample": 0,
         "cs": [],
@@ -46,8 +52,10 @@ def norm(it):
         "tags": [],
     }
 
-# Rebuild fixtures: keep existing football, replace/add multisport
-football = [f for f in fixtures if f.get("sp") != "basketball" and f.get("sp") != "icehockey" and f.get("prov") != "omega-db"]
+football = [
+    f for f in fixtures
+    if f.get("sp") not in ("basketball", "icehockey") and f.get("prov") != "omega-db"
+]
 existing = {f.get("id") for f in football}
 for it in items:
     if it.get("sport") == "football":
@@ -56,14 +64,16 @@ for it in items:
     if nf["ko"] and nf["id"] not in existing:
         football.append(nf)
         existing.add(nf["id"])
-fixtures = football
-json.dump(fixtures, open(f"{base}/fixtures.json","w"), separators=(",",":"))
 
-# Rebuild soonest: keep football soonest, remove old multisport, add new multisport scheduled
+json.dump(football, open(f"{base}/fixtures.json","w"), separators=(",",":"))
+
 try:
-    soonest = [f for f in json.load(open(f"{base}/soonest.json")) if f.get("sp") != "basketball" and f.get("sp") != "icehockey" and f.get("prov") != "omega-db"]
+    soonest = [
+        f for f in json.load(open(f"{base}/soonest.json"))
+        if f.get("sp") not in ("basketball", "icehockey") and f.get("prov") != "omega-db"
+    ]
 except Exception:
-    soonest = [f for f in fixtures if str(f.get("st","")).upper() == "SCHEDULED"][:300]
+    soonest = [f for f in football if str(f.get("st","")).upper() == "SCHEDULED"][:300]
 
 sids = {f.get("id") for f in soonest}
 for it in items:
@@ -75,12 +85,12 @@ for it in items:
     if nf["ko"] and nf["id"] not in sids:
         soonest.append(nf)
         sids.add(nf["id"])
+
 soonest.sort(key=lambda x: str(x.get("ko") or ""))
 json.dump(soonest[:500], open(f"{base}/soonest.json","w"), separators=(",",":"))
 
-# Update meta
 meta = json.load(open(f"{base}/meta.json"))
-meta.setdefault("counts", {})["fixtures"] = len(fixtures)
+meta.setdefault("counts", {})["fixtures"] = len(football)
 meta["generatedAt"] = datetime.datetime.utcnow().isoformat() + "Z"
 json.dump(meta, open(f"{base}/meta.json","w"), separators=(",",":"))
-print("Merged multisport with mdl.p. Total fixtures:", len(fixtures), "| soonest:", len(soonest))
+print("Merged multisport with full mdl schema. Total fixtures:", len(football), "| soonest:", len(soonest))
