@@ -62,7 +62,7 @@ export function FixtureRow({ fx, go }: { fx: Fixture; go: (p: string) => void })
         </div>
       </div>
       <div className="fx-prob">
-        <ProbBar h={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h} d={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d} a={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a} />
+        <ProbBar h={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).h} d={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).d} a={(fx.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).a} />
       </div>
       <div className="fx-score">
         {fx.hg !== null && fx.ag !== null ? (

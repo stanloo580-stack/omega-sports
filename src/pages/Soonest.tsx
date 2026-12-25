@@ -52,9 +52,9 @@ export default function Soonest({ go }: { go: (p: string) => void }) {
       <div className="grid g-2">
         {list.map((f) => {
           const best = [
-            { k: 'Home', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).h },
-            { k: 'Draw', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).d },
-            { k: 'Away', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).a },
+            { k: 'Home', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).h },
+            { k: 'Draw', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).d },
+            { k: 'Away', v: (f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).a },
           ].sort((a, b) => b.v - a.v)[0];
           return (
             <div className="card card-pad" key={f.id} style={{ cursor: 'pointer' }} onClick={() => go(`match/${encodeURIComponent(f.id)}`)}>
@@ -76,8 +76,8 @@ export default function Soonest({ go }: { go: (p: string) => void }) {
                 <span className="dim">
                   xG {f.mdl.lh.toFixed(2)}–{f.mdl.la.toFixed(2)}
                 </span>
-                <span className="dim">BTTS {pct((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).btts, 0)}</span>
-                <span className="dim">O2.5 {pct((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34 }).over['2.5'], 0)}</span>
+                <span className="dim">BTTS {pct((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} }).btts, 0)}</span>
+                <span className="dim">O2.5 {pct((f.mdl?.p || { h: 0.33, d: 0.33, a: 0.34, over: {} })?.over?.['2.5'], 0)}</span>
               </div>
               {f.tags.length > 0 && (
                 <div className="chip-row" style={{ marginTop: 10 }}>

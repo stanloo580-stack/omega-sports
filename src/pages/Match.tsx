@@ -187,7 +187,7 @@ export default function Match({ id, fixtures }: Props) {
                 </thead>
                 <tbody>
                   {overKeys.map((k) => {
-                    const o = m.p.over[k] ?? null;
+                    const o = m.p?.over?.[k] ?? null;
                     return (
                       <tr key={k}>
                         <td>Total goals {k}</td>
