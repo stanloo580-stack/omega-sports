@@ -384,3 +384,10 @@ table.data tbody tr:hover { background: rgba(255, 255, 255, 0.022); }
 }
 
 .hide-card { display: none !important; }
+
+.fx-row.fx-flash {
+  outline: 2px solid #d8b25c;
+  outline-offset: -2px;
+  background: rgba(216, 178, 92, 0.12) !important;
+  transition: background 0.4s ease;
+}

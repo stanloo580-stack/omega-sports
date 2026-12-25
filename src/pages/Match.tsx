@@ -145,7 +145,13 @@ export default function Match({
 
       <div id="omega-back-btn" style={{ marginBottom: 10 }}>
         <button
-          onClick={() => { window.location.hash = '#/fixtures'; }}
+          onClick={() => {
+            try {
+              if (fx?.id) sessionStorage.setItem('omega_last_fixture_id', String(fx.id));
+              sessionStorage.removeItem('omega_scrolled_to_fx');
+            } catch {}
+            window.location.hash = '#/fixtures';
+          }}
           style={{
             background: 'transparent',
             border: '1px solid rgba(255,255,255,0.18)',

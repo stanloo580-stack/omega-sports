@@ -35,7 +35,17 @@ export function FixtureRow({ fx, go }: { fx: Fixture; go: (p: string) => void })
   const { tz, saved, toggleSaved, favourites, toggleFavourite } = usePrefs();
   const isFav = favourites.includes(fx.hn) || favourites.includes(fx.an);
   return (
-    <div className="fx-row" onClick={() => go(`match/${encodeURIComponent(fx.id)}`)}>
+    <div
+      className="fx-row"
+      data-fx-id={fx.id}
+      onClick={() => {
+        try {
+          sessionStorage.setItem('omega_last_fixture_id', String(fx.id));
+          sessionStorage.removeItem('omega_scrolled_to_fx');
+        } catch {}
+        go(`match/${encodeURIComponent(fx.id)}`);
+      }}
+    >
       <div className="fx-time">
         <b>{fmtTime(fx.ko, tz)}</b>
         <span>{fmtDate(fx.ko, tz)}</span>
