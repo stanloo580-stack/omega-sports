@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
 import type { Competition, Fixture } from '../lib/types';
 import { addDaysKey, dateKey, fmtDate, nowKey } from '../lib/format';
 import { FixtureRow } from '../components/FixtureRow';
@@ -35,6 +35,57 @@ export default function Fixtures({ fixtures, comps, go, query = '' }: Props) {
   const [onlyFav, setOnlyFav] = useState(false);
   const [onlyPriced, setOnlyPriced] = useState(false);
   const [limit, setLimit] = useState(60);
+
+  // --- Omega Fixtures filter + scroll persistence ---
+  const __fxRestored = useRef(false);
+
+  useEffect(() => {
+    try {
+      const raw = sessionStorage.getItem('omega_fixtures_state');
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (saved.range !== undefined) setRange(saved.range);
+        if (saved.from !== undefined) setFrom(saved.from);
+        if (saved.to !== undefined) setTo(saved.to);
+        if (saved.continent !== undefined) setContinent(saved.continent);
+        if (saved.country !== undefined) setCountry(saved.country);
+        if (saved.comp !== undefined) setComp(saved.comp);
+        if (saved.q !== undefined) setQ(saved.q);
+        if (saved.onlyFav !== undefined) setOnlyFav(saved.onlyFav);
+        if (saved.onlyPriced !== undefined) setOnlyPriced(saved.onlyPriced);
+        if (saved.limit !== undefined) setLimit(saved.limit);
+        if (saved.scrollY != null) {
+          setTimeout(() => window.scrollTo(0, saved.scrollY), 120);
+        }
+      }
+    } catch {}
+    __fxRestored.current = true;
+  }, []);
+
+  useEffect(() => {
+    if (!__fxRestored.current) return;
+    try {
+      const prevRaw = sessionStorage.getItem('omega_fixtures_state');
+      const prev = prevRaw ? JSON.parse(prevRaw) : {};
+      sessionStorage.setItem('omega_fixtures_state', JSON.stringify({
+        ...prev,
+        range: range, from: from, to: to, continent: continent, country: country, comp: comp, q: q, onlyFav: onlyFav, onlyPriced: onlyPriced, limit: limit,
+        scrollY: window.scrollY
+      }));
+    } catch {}
+  }, [range, from, to, continent, country, comp, q, onlyFav, onlyPriced, limit]);
+
+  useEffect(() => {
+    return () => {
+      try {
+        const prevRaw = sessionStorage.getItem('omega_fixtures_state');
+        const prev = prevRaw ? JSON.parse(prevRaw) : {};
+        prev.scrollY = window.scrollY;
+        sessionStorage.setItem('omega_fixtures_state', JSON.stringify(prev));
+      } catch {}
+    };
+  }, []);
+
 
   useEffect(() => {
     if (params.get('comp')) setComp(params.get('comp')!);
