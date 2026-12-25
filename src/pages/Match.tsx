@@ -15,9 +15,11 @@ type Props = {
 const TABS = ['Model', 'Odds & markets', 'Form & H2H', 'Streaks'] as const;
 
 export default function Match({
-  const _sport = (fixtures.find(x => x.id === id)?.sp) || '';
-  const isBasketball = _sport === 'basketball';
  id, fixtures }: Props) {
+  const _match = (fixtures || []).find((x) => x.id === id) as any;
+  const _sport = _match?.sp || (_match?.c?.includes('basketball') ? 'basketball' : _match?.c?.includes('icehockey') ? 'icehockey' : '');
+  const isBasketball = _sport === 'basketball';
+
   const { tz, favourites, toggleFavourite } = usePrefs();
   const [tab, setTab] = useState<(typeof TABS)[number]>('Model');
 
