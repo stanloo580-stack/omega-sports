@@ -143,6 +143,23 @@ export default function Match({
         </div>
       </div>
 
+      <div id="omega-back-btn" style={{ marginBottom: 10 }}>
+        <button
+          onClick={() => { window.location.hash = '#/fixtures'; }}
+          style={{
+            background: 'transparent',
+            border: '1px solid rgba(255,255,255,0.18)',
+            color: '#fff',
+            borderRadius: 999,
+            padding: '6px 14px',
+            fontSize: 13,
+            cursor: 'pointer'
+          }}
+        >
+          ← Back
+        </button>
+      </div>
+
       <div className="tabs">
         {TABS.map((t) => (
           <button key={t} className={`tab ${tab === t ? 'active' : ''}`} onClick={() => setTab(t)}>
@@ -172,9 +189,9 @@ export default function Match({
                 </div>
               ))}
               <div style={{ display: 'flex', gap: 16, marginTop: 14, fontSize: 12 }} className="dim">
-                {isFootball && <span>{isFootball && 'Double chance'} 1X {pct(m.p.h + m.p.d, 0)}</span>}
-                <span>X2 {pct(m.p.d + m.p.a, 0)}</span>
-                <span>12 {pct(m.p.h + m.p.a, 0)}</span>
+                {isFootball && <span>Double chance 1X {pct(m.p.h + m.p.d, 0)}</span>}
+                {isFootball && <span>X2 {pct(m.p.d + m.p.a, 0)}</span>}
+                {isFootball && <span>12 {pct(m.p.h + m.p.a, 0)}</span>}
                 {isFootball && <span>DNB home {pct(m.p.h / Math.max(0.001, m.p.h + m.p.a), 0)}</span>}
               </div>
             </div>
@@ -238,7 +255,7 @@ export default function Match({
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-            <div className="card card-pad">
+            <div className={`card card-pad ${isFootball ? "" : "hide-card"}`}>
               <div className="field-label">Expected goals</div>
               <div style={{ display: 'flex', gap: 20, marginTop: 6 }}>
                 <div>
@@ -263,7 +280,7 @@ export default function Match({
                 over the last 18 months with a home-advantage term.
               </div>
             </div>
-            <div className="card card-pad">
+            <div className={`card card-pad ${isFootball ? "" : "hide-card"}`}>
               <div className="field-label">Season profile</div>
               {teams && teams[hk] ? (
                 <div style={{ fontSize: 12.4, display: 'flex', flexDirection: 'column', gap: 6, marginTop: 8 }}>

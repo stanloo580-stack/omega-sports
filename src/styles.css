@@ -382,3 +382,5 @@ table.data tbody tr:hover { background: rgba(255, 255, 255, 0.022); }
 .model-cards.hide-football > .card:nth-child(n+2) {
   display: none !important;
 }
+
+.hide-card { display: none !important; }
