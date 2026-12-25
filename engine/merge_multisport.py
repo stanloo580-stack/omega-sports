@@ -91,6 +91,29 @@ json.dump(soonest[:500], open(f"{base}/soonest.json","w"), separators=(",",":"))
 
 meta = json.load(open(f"{base}/meta.json"))
 meta.setdefault("counts", {})["fixtures"] = len(football)
+
+    # Sync real provider status from omega.db into meta.json
+    try:
+        import sqlite3
+        con = sqlite3.connect("data/omega.db")
+        rows = con.execute("SELECT provider, sport, state, key_present, last_success, last_error, notes FROM provider_status").fetchall()
+        con.close()
+        provs = []
+        for r in rows:
+            provs.append({
+                "name": r[0],
+                "sport": r[1],
+                "status": r[2] or ("CONNECTED" if r[3] else "NOT CONFIGURED"),
+                "key_required": bool(r[3]),
+                "last_success": r[4],
+                "last_error": r[5],
+                "notes": r[6] or ""
+            })
+        if provs:
+            meta["providers"] = provs
+    except Exception as e:
+        print("provider sync warn:", e)
+
 meta["generatedAt"] = datetime.datetime.utcnow().isoformat() + "Z"
 json.dump(meta, open(f"{base}/meta.json","w"), separators=(",",":"))
 print("Merged multisport with full mdl schema. Total fixtures:", len(football), "| soonest:", len(soonest))

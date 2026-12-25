@@ -14,7 +14,10 @@ type Props = {
 
 const TABS = ['Model', 'Odds & markets', 'Form & H2H', 'Streaks'] as const;
 
-export default function Match({ id, fixtures }: Props) {
+export default function Match({
+  const _sport = (fixtures.find(x => x.id === id)?.sp) || '';
+  const isBasketball = _sport === 'basketball';
+ id, fixtures }: Props) {
   const { tz, favourites, toggleFavourite } = usePrefs();
   const [tab, setTab] = useState<(typeof TABS)[number]>('Model');
 
@@ -166,7 +169,7 @@ export default function Match({ id, fixtures }: Props) {
                 </div>
               ))}
               <div style={{ display: 'flex', gap: 16, marginTop: 14, fontSize: 12 }} className="dim">
-                <span>Double chance 1X {pct(m.p.h + m.p.d, 0)}</span>
+                <span>{!isBasketball && 'Double chance'} 1X {pct(m.p.h + m.p.d, 0)}</span>
                 <span>X2 {pct(m.p.d + m.p.a, 0)}</span>
                 <span>12 {pct(m.p.h + m.p.a, 0)}</span>
                 <span>DNB home {pct(m.p.h / Math.max(0.001, m.p.h + m.p.a), 0)}</span>
