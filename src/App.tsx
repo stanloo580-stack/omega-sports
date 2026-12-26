@@ -130,30 +130,6 @@ export default function App() {
     [tz, favourites, saved, toggleFavourite, toggleSaved],
   );
 
-  
-  useEffect(() => {
-    try {
-      const savedPage = localStorage.getItem('omega_page');
-      const savedParam = localStorage.getItem('omega_param');
-      const currentHash = window.location.hash.replace(/^#\/?/, '');
-      if (!currentHash && savedPage && savedPage !== 'dashboard') {
-        if (savedPage === 'match' && savedParam) {
-          window.location.hash = '#/match/' + encodeURIComponent(savedParam);
-        } else {
-          window.location.hash = '#/' + savedPage;
-        }
-      }
-    } catch {}
-  }, []);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem('omega_page', page || 'dashboard');
-      if (param) localStorage.setItem('omega_param', param);
-      else localStorage.removeItem('omega_param');
-    } catch {}
-  }, [page, param]);
-
 const title = NAV.find((n) => n.id === page)?.label || (page === 'match' ? 'Match centre' : 'Overview');
   const today = fmtDate(new Date().toISOString(), tz);
 
