@@ -76,40 +76,7 @@ export default function Fixtures({ fixtures, comps, go, query = '' }: Props) {
   }, [range, from, to, continent, country, comp, q, onlyFav, onlyPriced, limit]);
 
   useEffect(() => {
-    
-  // --- Omega scroll to exact clicked match ---
-  useEffect(() => {
-    try {
-      const targetId = sessionStorage.getItem('omega_last_fixture_id');
-      if (!targetId) return;
-      if (sessionStorage.getItem('omega_scrolled_to_fx') === '1') return;
-      const idx = filtered.findIndex((f: any) => String(f.id) === targetId);
-      if (idx >= limit && idx < 2000) {
-        setLimit(idx + 25);
-      }
-    } catch {}
-  }, [filtered, limit]);
-
-  useEffect(() => {
-    try {
-      const targetId = sessionStorage.getItem('omega_last_fixture_id');
-      if (!targetId) return;
-      if (sessionStorage.getItem('omega_scrolled_to_fx') === '1') return;
-      const timer = setTimeout(() => {
-        const rows = Array.from(document.querySelectorAll('.fx-row'));
-        const el = rows.find((r) => r.getAttribute('data-fx-id') === targetId) as HTMLElement | undefined;
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          el.classList.add('fx-flash');
-          sessionStorage.setItem('omega_scrolled_to_fx', '1');
-          setTimeout(() => el.classList.remove('fx-flash'), 2600);
-        }
-      }, 350);
-      return () => clearTimeout(timer);
-    } catch {}
-  }, [filtered, limit]);
-
-return () => {
+    return () => {
       try {
         const prevRaw = sessionStorage.getItem('omega_fixtures_state');
         const prev = prevRaw ? JSON.parse(prevRaw) : {};
