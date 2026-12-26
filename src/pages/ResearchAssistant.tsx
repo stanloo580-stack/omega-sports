@@ -4,7 +4,8 @@ import { useJson } from '../lib/data';
 export default function ResearchAssistant() {
   const { data } = useJson<any[]>('research_reports.json');
   const reports = data || [];
-  const [sel, setSel] = useState<any>(reports[0] || null);
+  const [sel, setSel] = useState<any>(null);
+  const current = sel || reports[0] || null;
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
       <div className="card card-pad">
@@ -18,16 +19,16 @@ export default function ResearchAssistant() {
           ))}
         </select>
       </div>
-      {sel && (
+      {current && (
         <div className="card card-pad">
-          <h3>{sel.home} v {sel.away}</h3>
-          <div className="dim" style={{ fontSize: 12 }}>Provider: {sel.provider} · Sample: {sel.sample_size} · Confidence: {sel.confidence}</div>
-          <div style={{ marginTop: 10 }}><b>Model Probabilities:</b> <span className="dim">{JSON.stringify(sel.model_probs)}</span></div>
-          <div style={{ marginTop: 8 }}><b>Value Pick:</b> {sel.value_pick ? `${sel.value_pick.selection} @ ${sel.value_pick.book_odd} (EV +${sel.value_pick.ev_pct}%)` : 'None (rejected / no price)'}</div>
-          <div style={{ marginTop: 8 }}><b>Supporting Evidence:</b><ul>{(sel.evidence || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
-          <div style={{ marginTop: 8 }}><b>Counterarguments:</b><ul>{(sel.counterarguments || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
-          <div style={{ marginTop: 8 }}><b>Missing Info:</b><ul>{(sel.missing_info || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
-          <div style={{ marginTop: 8, color: '#f87171' }}><b>Reject Reason:</b> {sel.reject_reason || 'None (eligible)'}</div>
+          <h3>{current.home} v {current.away}</h3>
+          <div className="dim" style={{ fontSize: 12 }}>Provider: {current.provider} · Sample: {current.sample_size} · Confidence: {current.confidence}</div>
+          <div style={{ marginTop: 10 }}><b>Model Probabilities:</b> <span className="dim">{JSON.stringify(current.model_probs)}</span></div>
+          <div style={{ marginTop: 8 }}><b>Value Pick:</b> {current.value_pick ? `${current.value_pick.selection} @ ${current.value_pick.book_odd} (EV +${current.value_pick.ev_pct}%)` : 'None (rejected / no price)'}</div>
+          <div style={{ marginTop: 8 }}><b>Supporting Evidence:</b><ul>{(current.evidence || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
+          <div style={{ marginTop: 8 }}><b>Counterarguments:</b><ul>{(current.counterarguments || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
+          <div style={{ marginTop: 8 }}><b>Missing Info:</b><ul>{(current.missing_info || []).map((e: string, i: number) => <li key={i}>{e}</li>)}</ul></div>
+          <div style={{ marginTop: 8, color: '#f87171' }}><b>Reject Reason:</b> {current.reject_reason || 'None (eligible)'}</div>
         </div>
       )}
     </div>
